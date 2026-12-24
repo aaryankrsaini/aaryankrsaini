@@ -4,6 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=60&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=850&height=100&lines=AARYAN+SAINI;A∆RY∆N+S∆INI;⧨+AARYAN+SAINI+⧨" alt="Epic Name">
 
   <h2>◈ SDET / QA AUTOMATION ENGINEER ◈</h2>
+  <p><b>Aaryan Kumar Saini</b> · GitHub: <a href="https://github.com/Aaryan-Saini">Aaryan-Saini</a> · Portfolio: <a href="https://aaryansaini.vercel.app">aaryansaini.vercel.app</a></p>
 </div>
 
 ---
