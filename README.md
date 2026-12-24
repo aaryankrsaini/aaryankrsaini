@@ -53,7 +53,7 @@ JavaScript, Manifest V3
 
 <br clear="both">
 
-<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-fincorp.webp" alt="The Saatvik Fincorp home page, headed: Many EMIs? Make it one."></a>
+<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-website.webp" alt="The Saatvik Fincorp home page, headed: Many EMIs? Make it one."></a>
 
 ### [Saatvik Fincorp](https://saatvikfincorp.com)
 
