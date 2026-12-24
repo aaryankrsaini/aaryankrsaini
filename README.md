@@ -53,34 +53,21 @@ JavaScript, Manifest V3
 
 <br clear="both">
 
-<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-website.webp" alt="The Saatvik Fincorp home page, headed: Many EMIs? Make it one."></a>
+### [Saatvik Fincorp: full website and CRM system](https://saatvikfincorp.com)
 
-### [Saatvik Fincorp](https://saatvikfincorp.com)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/saatvik-system-mobile.webp">
+  <img src="assets/saatvik-system.webp" alt="The Saatvik Fincorp website, headed Many EMIs? Make it one, beside its CRM dashboard showing sample data" width="100%">
+</picture>
 
-The company website for a loan advisory firm. As a web developer intern I led a team of three to design, build and launch it, and it reached more than 1,000 people in its first month.
+One system for a loan advisory firm. The website brings enquiries in, and the CRM takes each one from the first call to the loan being paid out.
 
-I still work on it. It now has guides in English, Hindi, Kannada and Telugu.
+- **Website:** I led a team of three to design, build and launch it as an intern, and it reached more than 1,000 people in its first month. I still work on it, and it now has guides in English, Hindi, Kannada and Telugu. Built with HTML, CSS and JavaScript.
+- **CRM:** leads from ads, WhatsApp and the website land in one place and move through eight clear steps. It also tracks customers, their EMIs and payouts, with separate access for each role. Built with React, TypeScript and Firebase.
 
-HTML, CSS, JavaScript
+**[Visit the website](https://saatvikfincorp.com)** (the CRM picture shows sample data, and the code is private)
 
-**[Visit the website](https://saatvikfincorp.com)**
-
-<br clear="both">
-
-<img align="right" width="420" src="assets/saatvik-crm.webp" alt="The CRM dashboard with sample data: new leads, pipeline value, and how many leads are at each step">
-
-### Saatvik CRM
-
-The staff system behind Saatvik Fincorp. Leads from ads, WhatsApp and the website land in one place, and staff take each one through eight steps, from the first call to the loan being paid out.
-
-It also tracks customers, their EMIs and payouts, with separate access for each role.
-
-React, TypeScript, Firebase
-
-The screenshot shows sample data. The code is private.
-
-<br clear="both">
-
+<br>
 ### More projects
 
 | Project | What I did |
@@ -126,8 +113,8 @@ May to July 2025
 ## Education and recognition
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/education-mobile.webp">
-  <img src="assets/education.webp" alt="BCA in Artificial Intelligence and Data Science, Poornima University, with four awards and competitions" width="100%">
+  <source media="(max-width: 600px)" srcset="assets/awards-mobile.webp">
+  <img src="assets/awards.webp" alt="BCA in Artificial Intelligence and Data Science, Poornima University, CGPA 8.20 out of 10, with four award medals" width="100%">
 </picture>
 
 <details>
@@ -138,7 +125,7 @@ May to July 2025
 - 50% merit scholarship, Poornima University
 - Top 10, Prayogam inter-university competition
 - Top 50, Hack2Skill hackathon
-- Google Solution Challenge, team project (EMSOS)
+- Google Solution Challenge, took part with EMSOS
 
 </details>
 
