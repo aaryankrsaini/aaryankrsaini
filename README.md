@@ -1,239 +1,111 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,30:764ba2,70:f093fb,100:667eea&height=200&section=header&animation=twinkling" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.webp">
+  <img src="assets/banner.webp" alt="Aaryan Kumar Saini" width="100%">
+</picture>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=60&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=850&height=100&lines=AARYAN+SAINI;A∆RY∆N+S∆INI;⧨+AARYAN+SAINI+⧨" alt="Epic Name">
+I'm **Aaryan Kumar Saini** (`aaryankrsaini`), a junior quality engineer at [Kayease](https://kayease.com) in Jaipur, India. I test web and mobile apps across every role that uses them, and I build browser and Android tools along the way.
 
-  <h2>◈ JUNIOR QUALITY ENGINEER @ KAYEASE ◈</h2>
-  <p><b>Aaryan Kumar Saini</b> · GitHub: <a href="https://github.com/aaryankrsaini">aaryankrsaini</a> · Portfolio: <a href="https://aaryansaini.vercel.app">aaryansaini.vercel.app</a></p>
-</div>
+**[Portfolio](https://aaryansaini.vercel.app)** &nbsp;&nbsp; **[Résumé](https://aaryansaini.vercel.app/resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/aaryan-saini)** &nbsp;&nbsp; **[Email](mailto:aaryankrsaini24@gmail.com)**
 
----
+<sub>The locator in the banner works. Run it on my profile page and Playwright finds the banner.</sub>
 
-## 📍 Quick Stats
+## Projects
 
-<div align="center">
-<table>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/⚡_LOCATION-Jaipur%2C_Rajasthan%2C_India-667eea?style=for-the-badge&labelColor=0f0f23&logo=googlemaps&logoColor=white">
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/🎯_EXPERTISE-Manual_Testing_×_Regression_×_Cross--Browser-f093fb?style=for-the-badge&labelColor=0f0f23">
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/🚀_STATUS-Junior_Quality_Engineer_since_Dec_2025-764ba2?style=for-the-badge&labelColor=0f0f23">
-</td>
-</tr>
-</table>
-</div>
+<a href="https://github.com/aaryankrsaini/android-emulator-online"><img align="right" width="420" src="assets/android-emulator-online.webp" alt="An Android phone running Wikipedia in a browser tab, with four saved test accounts beside it"></a>
 
----
+### [Android Emulator Online](https://github.com/aaryankrsaini/android-emulator-online)
 
-## 🌟 About Me
+Drop an APK on a web page and use it on a clean Android 15 phone in your browser. Save a login for each role and switch with one click, or put two phones side by side to test an admin and a customer talking to each other.
 
-<table>
-<tr>
-<td width="35%" align="center" valign="middle">
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%">
-</td>
-<td width="65%" valign="top">
+It's free and runs on your own computer, so the app and its logins stay with you.
 
-**Junior Quality Engineer at Kayease** (Dec 2025 – now), testing web and mobile apps: manual, functional, regression, smoke, UI and cross-browser testing.
+JavaScript, Node.js, scrcpy, WebCodecs
 
-- End-to-end testing of Sales Management Systems and a School ERP across multiple user roles
-- Validation of Teacher and Student mobile apps, including face-recognition attendance
-- Testing of Shopify themes, ThemeForest templates and e-commerce sites
+**[See the code](https://github.com/aaryankrsaini/android-emulator-online)**
 
-Before that, **Web Developer Intern at Saatvik Fincorp** (May – July 2025).
+<br clear="both">
 
-🎓 **BCA in Artificial Intelligence & Data Science**, Poornima University, Jaipur (CGPA 8.20/10)
+<a href="https://aaryansaini.vercel.app/#work"><img align="right" width="420" src="assets/locator-picker.webp" alt="A shop page with its button outlined in violet and the message: Captured 1, role"></a>
 
-</td>
-</tr>
-</table>
+### Locator Picker
 
----
+A Chrome extension that gives you a reliable Playwright locator for anything you right-click. It picks the strongest one that matches only that element and checks it against the live page first.
 
-## 🛠️ QA Tech Stack & Core Arsenal
+Record a whole flow and export it as locators, test steps or a runnable test file. It makes no network requests, and all 58 of its tests pass.
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/Jira-667eea?style=flat-square&logo=jira&logoColor=white">
-<br><sub>Bug reporting & tracking</sub>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/Postman-764ba2?style=flat-square&logo=postman&logoColor=white">
-<br><sub>API testing (basics)</sub>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/k6/k6-original.svg" alt="K6" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/K6-f093fb?style=flat-square&logo=k6&logoColor=white">
-<br><sub>Performance testing</sub>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/SQL-667eea?style=flat-square&logo=mysql&logoColor=white">
-<br><sub>Database testing</sub>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/Python_%26_JavaScript-764ba2?style=flat-square&logo=python&logoColor=white">
-<br><sub>Programming</sub>
-</td>
-</tr>
-</table>
+JavaScript, Playwright, Manifest V3
 
-<p><b>Testing:</b> Manual · Functional · Regression · Smoke · Sanity · Integration · System · UAT · Cross-Browser & Responsive · Auth & OTP flows · Test case design</p>
-<p><b>Also:</b> Git & GitHub · VS Code · Chrome DevTools · PostgreSQL (basics) · HTML · CSS · Prompt Engineering</p>
+**[See it on my portfolio](https://aaryansaini.vercel.app/#work)** (the code is private)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2000&pause=1000&color=f093fb&center=true&vCenter=true&width=650&lines=Shift-Left+Testing+%2B+Scalability+%2B+Quality;Breaking+Code+So+Users+Don%27t;Leveling+Up+Software+Reliability+%E2%9C%A8" alt="QA Philosophy">
-</div>
+<br clear="both">
 
----
+<a href="https://compartment.vercel.app"><img align="right" width="420" src="assets/compartment.webp" alt="Compartment's container switcher listing Personal, Work, Banking, Shopping, Client and Teaching"></a>
 
-## 🚀 Showcase Projects
+### [Compartment](https://compartment.vercel.app)
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
+Container tabs for Chrome. Stay signed in to the same site as several people at once, in one window, without logging out or opening a second profile.
 
-### 🏥 Diabetic Retinopathy Detection
-<img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="100%" alt="Medical AI"/>
+Each container keeps its own cookies and storage, and nothing it saves leaves your computer.
 
-**Team Leader & AI Engineer · Prayogam (Nov 2023 – Apr 2024)**
-- 🎯 Classifies severity (Mild / Moderate / Severe) from retinal images
-- 📊 Trained on 50,000 retinal images (20GB Kaggle dataset)
-- ⚡ Raised accuracy from 65% to 80%
-- 🧠 Python, TensorFlow, Keras, CNN
+JavaScript, Manifest V3
 
-</td>
-<td width="50%" valign="top">
+**[Visit the website](https://compartment.vercel.app)** (the code is private)
 
-### 🧠 Brain Tumor Detection
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%" alt="Brain tumor detection"/>
+<br clear="both">
 
-**Quality Assurance · 3rd Year Project (Feb – Apr 2026)**
-- 🎯 Functional and usability testing of an AI-based detection app
-- 🧪 Test cases for image upload, prediction and result display
-- 🐞 Logged and tracked bugs, verified fixes and model output
-- 🧠 Manual Testing, Test Case Design, Bug Reporting
+<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-fincorp.webp" alt="The Saatvik Fincorp home page in a browser window"></a>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+### [Saatvik Fincorp](https://saatvikfincorp.com)
 
-### 🏦 Saatvik Fincorp — Business Website
-<img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="50%" alt="Business website"/>
+The company website for a loan advisory firm. As a web developer intern I led a team of three to design, build and launch its 10+ pages, then tested it across browsers and devices before release.
 
-**Web Developer Intern · Led a 3-person team**
-- 🎯 Designed, built and launched a 10+ page website from scratch
-- 🎨 Testimonials, dark/light mode and responsive navbar (+35% user retention)
-- 📈 1,000+ users in the first month
+It reached more than 1,000 people in its first month.
 
-[![Visit Website](https://img.shields.io/badge/Visit_Website-f093fb?style=for-the-badge)](https://saatvikfincorp.com)
+HTML, CSS, JavaScript
 
-</td>
-</tr>
-</table>
+**[Visit the website](https://saatvikfincorp.com)**
 
-<p><b>🏆 Achievements:</b> 50% Merit UG Scholarship · Top 10, Prayogam Inter-University Competition · Top 50, Hack2Skill Hackathon · Google Solution Challenge</p>
-<p><b>📜 Certifications:</b> MySQL · Excel · DSA · Cyber-Security · Prompt Engineering</p>
-</div>
+<br clear="both">
 
----
+### More projects
 
-## 📊 Development Insights
+| Project | What I did |
+| :-- | :-- |
+| **Diabetic retinopathy detection**<br>Prayogam, 2023 to 2024 | Led the team building a model that grades the disease from retinal images. Trained on 50,000 images, with accuracy raised from 65% to 80%. Python, TensorFlow, Keras. |
+| **Brain tumour detection**<br>Third-year project, 2026 | Tested an AI detection app: wrote and ran the test cases for image upload, prediction and results, then verified the fixes. |
+| **[EMSOS](https://github.com/aaryankrsaini/EMSOS)**<br>Google Solution Challenge | Led a team of three on an emergency response app concept with an SOS button, live location and alerts to nearby rescuers. The repository holds the project write-up. |
+| **[Portfolio](https://github.com/aaryankrsaini/Portfolio)**<br>2026 | Built my own site, including its WebGL hero and scroll animation. Next.js, TypeScript, GSAP. |
 
-<div align="center">
+## Experience
 
-### 📈 Contribution Journey
+**Junior quality engineer, [Kayease](https://kayease.com)**<br>
+December 2025 to now
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaryankrsaini&theme=tokyonight" width="100%" alt="Contribution Timeline"/>
+- Test sales management systems end to end across admin, manager, sales agent, distributor and accounts roles.
+- Test a school ERP across five roles, plus its teacher and student mobile apps, including face recognition attendance.
+- Check Shopify themes, ThemeForest templates and online stores for responsiveness, usability and release readiness.
 
-### 📋 Performance Metrics
+**Web developer intern, [Saatvik Fincorp](https://saatvikfincorp.com)**<br>
+May to July 2025
 
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaryankrsaini&theme=tokyonight" width="100%" alt="GitHub Stats"/>
-</td>
-<td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaryankrsaini&theme=tokyonight" width="100%" alt="Top Languages"/>
-</td>
-</tr>
-</table>
+- Led three people to design, build and launch the company website from scratch.
+- Wrote the test cases for its critical flows, reported bugs and verified the fixes.
 
-</div>
+## Skills
 
----
+| | |
+| :-- | :-- |
+| **Testing** | Manual, functional, regression, smoke, sanity, integration, system and UAT |
+| **Coverage** | Cross-browser, responsive and mobile testing, sign-in and OTP flows, API testing (basics), database testing |
+| **Tools** | Jira, Postman, K6, Git, GitHub, Chrome DevTools, VS Code |
+| **Languages** | JavaScript, Python, SQL, HTML, CSS |
+| **Databases** | MySQL, PostgreSQL (basics) |
 
-## 🎵 Development Soundtrack
+## Education and recognition
 
-<div align="center">
+**BCA in Artificial Intelligence and Data Science**, Poornima University, Jaipur. CGPA 8.20 out of 10.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=4000&pause=1000&color=764ba2&center=true&vCenter=true&width=500&lines=🎧+Currently+Listening+🎧;Lo-Fi+%7C+Synthwave+%7C+Ambient+Coding+Music;Music+%2B+Code+%3D+Flow+State+%E2%9C%A8" alt="Music Status">
-
-<br>
-
-[![Spotify](https://img.shields.io/badge/Spotify-Listen_Now-1ED760?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0f0f23)](https://open.spotify.com)
-&nbsp;
-<img src="https://img.shields.io/badge/Genre-Synthwave_%7C_Lo--Fi-667eea?style=for-the-badge&labelColor=0f0f23" alt="Genre"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Mode-Deep_Focus-764ba2?style=for-the-badge&labelColor=0f0f23" alt="Mode"/>
-
-<br><br>
-
-*"Code flows better with the right rhythm"* 🎶
-
-</div>
-
----
-
-## 🌐 Connect & Collaborate Hub
-
-<div align="center">
-<table>
-<tr>
-<td align="center">
-<a href="mailto:aaryankrsaini24@gmail.com">
-<img src="https://img.shields.io/badge/📧_EMAIL-DIRECT_MESSAGE-667eea?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0f23" height="50">
-</a>
-</td>
-<td align="center">
-<a href="https://linkedin.com/in/aaryan-saini">
-<img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT_NOW-764ba2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0f23" height="50">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/aaryankrsaini">
-<img src="https://img.shields.io/badge/⚡_GITHUB-EXPLORE_REPOS-f093fb?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0f23" height="50">
-</a>
-</td>
-</tr>
-</table>
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,30:764ba2,70:f093fb,100:667eea&height=150&section=footer&animation=twinkling" width="100%">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=14&duration=5000&pause=2000&color=F093FB&center=true&vCenter=true&width=600&lines=◣+DIGITALLY+CRAFTED+WITH+💜+BY+AARYAN+SAINI+◥" alt="Digital Signature">
-</div>
+- 50% merit scholarship, Poornima University
+- Top 10, Prayogam inter-university competition
+- Top 50, Hack2Skill hackathon
+- Certifications in MySQL, Excel, data structures and algorithms, cyber-security and prompt engineering
