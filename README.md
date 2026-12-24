@@ -169,13 +169,10 @@ Before that, **Web Developer Intern at Saatvik Fincorp** (May – July 2025).
 
 <table>
 <tr>
-<td width="33%" align="center">
+<td width="50%" align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaryankrsaini&theme=tokyonight" width="100%" alt="GitHub Stats"/>
 </td>
-<td width="33%" align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaryankrsaini&theme=tokyonight&hide_border=true&background=1a1a2e&stroke=764ba2&ring=667eea&fire=f093fb&currStreakLabel=f093fb" width="100%" alt="GitHub Streak"/>
-</td>
-<td width="33%" align="center">
+<td width="50%" align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaryankrsaini&theme=tokyonight" width="100%" alt="Top Languages"/>
 </td>
 </tr>
