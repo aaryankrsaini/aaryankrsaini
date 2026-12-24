@@ -3,7 +3,7 @@
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=60&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=850&height=100&lines=AARYAN+SAINI;A∆RY∆N+S∆INI;⧨+AARYAN+SAINI+⧨" alt="Epic Name">
 
-  <h2>◈ SDET / QA AUTOMATION ENGINEER ◈</h2>
+  <h2>◈ JUNIOR QUALITY ENGINEER @ KAYEASE ◈</h2>
   <p><b>Aaryan Kumar Saini</b> · GitHub: <a href="https://github.com/Aaryan-Saini">Aaryan-Saini</a> · Portfolio: <a href="https://aaryansaini.vercel.app">aaryansaini.vercel.app</a></p>
 </div>
 
@@ -20,12 +20,12 @@
 </tr>
 <tr>
 <td align="center">
-<img src="https://img.shields.io/badge/🎯_EXPERTISE-Test_Automation_×_API_Testing_×_SDET-f093fb?style=for-the-badge&labelColor=0f0f23">
+<img src="https://img.shields.io/badge/🎯_EXPERTISE-Manual_Testing_×_Regression_×_Cross--Browser-f093fb?style=for-the-badge&labelColor=0f0f23">
 </td>
 </tr>
 <tr>
 <td align="center">
-<img src="https://img.shields.io/badge/🚀_STATUS-Open_for_QA_%26_SDET_Opportunities-764ba2?style=for-the-badge&labelColor=0f0f23">
+<img src="https://img.shields.io/badge/🚀_STATUS-Junior_Quality_Engineer_since_Dec_2025-764ba2?style=for-the-badge&labelColor=0f0f23">
 </td>
 </tr>
 </table>
@@ -41,9 +41,15 @@
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%">
 </td>
 <td width="65%" valign="top">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=1800&pause=400&color=667eea&multiline=true&width=500&height=180&lines=3%2B+Years+in+Software+Engineering+%F0%9F%9A%80;UI+%26+API+Automation+Specialist+%F0%9F%8E%AF;Test+Framework+Architecture+%F0%9F%8F%97%EF%B8%8F;CI%2FCD+Quality+Gate+Guardian+%F0%9F%9B%A1%EF%B8%8F;Zero-Defect+Delivery+Champion+%E2%9C%A8" alt="Journey Stats">
+**Junior Quality Engineer at Kayease** (Dec 2025 – now), testing web and mobile apps: manual, functional, regression, smoke, UI and cross-browser testing.
 
-**I've been engineering software for over 3 years**, specializing in test automation, quality architecture, and system resilience. After working across the tech ecosystem, I found my true passion in **QA Automation & SDET** — building rock-solid test frameworks, uncovering edge cases, and ensuring that high-scale production systems operate with zero flaws.
+- End-to-end testing of Sales Management Systems and a School ERP across multiple user roles
+- Validation of Teacher and Student mobile apps, including face-recognition attendance
+- Testing of Shopify themes, ThemeForest templates and e-commerce sites
+
+Before that, **Web Developer Intern at Saatvik Fincorp** (May – July 2025).
+
+🎓 **BCA in Artificial Intelligence & Data Science**, Poornima University, Jaipur (CGPA 8.20/10)
 
 </td>
 </tr>
@@ -57,37 +63,40 @@
 <table>
 <tr>
 <td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" width="55" height="55"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" width="55" height="55"/>
 <br><br>
-<img src="https://img.shields.io/badge/Playwright_%26_UI-667eea?style=flat-square&logo=playwright&logoColor=white">
-<br><sub>E2E cross-browser automation</sub>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="Pytest" width="55" height="55"/>
-<br><br>
-<img src="https://img.shields.io/badge/Pytest_%26_API-764ba2?style=flat-square&logo=pytest&logoColor=white">
-<br><sub>REST & Contract testing</sub>
+<img src="https://img.shields.io/badge/Jira-667eea?style=flat-square&logo=jira&logoColor=white">
+<br><sub>Bug reporting & tracking</sub>
 </td>
 <td align="center" width="20%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="55" height="55"/>
 <br><br>
-<img src="https://img.shields.io/badge/Postman_%26_JMeter-f093fb?style=flat-square&logo=postman&logoColor=white">
-<br><sub>API mock & performance testing</sub>
+<img src="https://img.shields.io/badge/Postman-764ba2?style=flat-square&logo=postman&logoColor=white">
+<br><sub>API testing (basics)</sub>
 </td>
 <td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="CI/CD" width="55" height="55"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/k6/k6-original.svg" alt="K6" width="55" height="55"/>
 <br><br>
-<img src="https://img.shields.io/badge/CI%2FCD_%26_Docker-667eea?style=flat-square&logo=githubactions&logoColor=white">
-<br><sub>Automated pipeline test gates</sub>
+<img src="https://img.shields.io/badge/K6-f093fb?style=flat-square&logo=k6&logoColor=white">
+<br><sub>Performance testing</sub>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="55" height="55"/>
+<br><br>
+<img src="https://img.shields.io/badge/SQL-667eea?style=flat-square&logo=mysql&logoColor=white">
+<br><sub>Database testing</sub>
 </td>
 <td align="center" width="20%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="55" height="55"/>
 <br><br>
-<img src="https://img.shields.io/badge/Python_%26_TypeScript-764ba2?style=flat-square&logo=python&logoColor=white">
-<br><sub>Object-oriented test harnesses</sub>
+<img src="https://img.shields.io/badge/Python_%26_JavaScript-764ba2?style=flat-square&logo=python&logoColor=white">
+<br><sub>Programming</sub>
 </td>
 </tr>
 </table>
+
+<p><b>Testing:</b> Manual · Functional · Regression · Smoke · Sanity · Integration · System · UAT · Cross-Browser & Responsive · Auth & OTP flows · Test case design</p>
+<p><b>Also:</b> Git & GitHub · VS Code · Chrome DevTools · PostgreSQL (basics) · HTML · CSS · Prompt Engineering</p>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2000&pause=1000&color=f093fb&center=true&vCenter=true&width=650&lines=Shift-Left+Testing+%2B+Scalability+%2B+Quality;Breaking+Code+So+Users+Don%27t;Leveling+Up+Software+Reliability+%E2%9C%A8" alt="QA Philosophy">
 </div>
@@ -101,50 +110,48 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 AI Medical Diagnostics Platform
+### 🏥 Diabetic Retinopathy Detection
 <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="100%" alt="Medical AI"/>
 
-**Intelligent retinal disease detection system**
-- 🎯 **Impact**: Early diagnosis preventing vision loss
-- 🧠 **Tech Stack**: Python, TensorFlow, OpenCV, Streamlit
-- 📊 **Scale**: 50,000+ medical images processed
-- ⚡ **Performance**: 89% accuracy with real-time inference
-
-[![Explore Code](https://img.shields.io/badge/Explore_Code-667eea?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aaryan-saini)
+**Team Leader & AI Engineer · Prayogam (Nov 2023 – Apr 2024)**
+- 🎯 Classifies severity (Mild / Moderate / Severe) from retinal images
+- 📊 Trained on 50,000 retinal images (20GB Kaggle dataset)
+- ⚡ Raised accuracy from 65% to 80%
+- 🧠 Python, TensorFlow, Keras, CNN
 
 </td>
 <td width="50%" valign="top">
 
-### 🆘 Smart Emergency Response System
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%" alt="Emergency System"/>
+### 🧠 Brain Tumor Detection
+<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%" alt="Brain tumor detection"/>
 
-**Intelligent emergency detection & response**
-- 🎯 **Impact**: Real-time safety with location intelligence
-- 🧠 **Tech Stack**: JavaScript, Firebase, Maps API, WebRTC
-- 📱 **Features**: GPS tracking, smart alerts, emergency contacts
-- ⚡ **Response Time**: <15 seconds for critical alerts
-
-[![Explore Code](https://img.shields.io/badge/Explore_Code-764ba2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aaryan-saini)
+**Quality Assurance · 3rd Year Project (Feb – Apr 2026)**
+- 🎯 Functional and usability testing of an AI-based detection app
+- 🧪 Test cases for image upload, prediction and result display
+- 🐞 Logged and tracked bugs, verified fixes and model output
+- 🧠 Manual Testing, Test Case Design, Bug Reporting
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
-### 🏦 Modern Banking Platform - Saatvik Fincorp
-<img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="50%" alt="Banking Platform"/>
+### 🏦 Saatvik Fincorp — Business Website
+<img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="50%" alt="Business website"/>
 
-**Next-generation digital banking experience**
-- 🎯 **Vision**: Redefining digital banking with premium UX/UI
-- 🧠 **Tech Stack**: Vanilla JS, Advanced CSS3, Responsive Design
-- 🎨 **Features**: 12+ pages, dual themes, 60+ micro-interactions
-- ⚡ **Performance**: 98/100 Lighthouse score, optimized loading
+**Web Developer Intern · Led a 3-person team**
+- 🎯 Designed, built and launched a 10+ page website from scratch
+- 🎨 Testimonials, dark/light mode and responsive navbar (+35% user retention)
+- 📈 1,000+ users in the first month
 
-[![Explore Code](https://img.shields.io/badge/Explore_Code-f093fb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aaryan-saini)
+[![Visit Website](https://img.shields.io/badge/Visit_Website-f093fb?style=for-the-badge)](https://saatvikfincorp.com)
 
 </td>
 </tr>
 </table>
+
+<p><b>🏆 Achievements:</b> 50% Merit UG Scholarship · Top 10, Prayogam Inter-University Competition · Top 50, Hack2Skill Hackathon · Google Solution Challenge</p>
+<p><b>📜 Certifications:</b> MySQL · Excel · DSA · Cyber-Security · Prompt Engineering</p>
 </div>
 
 ---
@@ -217,13 +224,8 @@
 </tr>
 <tr>
 <td align="center">
-<a href="https://github.com/aaryan-saini">
+<a href="https://github.com/Aaryan-Saini">
 <img src="https://img.shields.io/badge/⚡_GITHUB-EXPLORE_REPOS-f093fb?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0f23" height="50">
-</a>
-</td>
-<td align="center">
-<a href="https://leetcode.com/aaryan-saini">
-<img src="https://img.shields.io/badge/🧠_LEETCODE-PROBLEM_SOLVING-667eea?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f0f23" height="50">
 </a>
 </td>
 </tr>
