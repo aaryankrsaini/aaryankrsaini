@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=60&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=850&height=100&lines=AARYAN+SAINI;A∆RY∆N+S∆INI;⧨+AARYAN+SAINI+⧨" alt="Epic Name">
 
   <h2>◈ JUNIOR QUALITY ENGINEER @ KAYEASE ◈</h2>
-  <p><b>Aaryan Kumar Saini</b> · GitHub: <a href="https://github.com/Aaryan-Saini">Aaryan-Saini</a> · Portfolio: <a href="https://aaryansaini.vercel.app">aaryansaini.vercel.app</a></p>
+  <p><b>Aaryan Kumar Saini</b> · GitHub: <a href="https://github.com/aaryankrsaini">aaryankrsaini</a> · Portfolio: <a href="https://aaryansaini.vercel.app">aaryansaini.vercel.app</a></p>
 </div>
 
 ---
@@ -163,20 +163,20 @@ Before that, **Web Developer Intern at Saatvik Fincorp** (May – July 2025).
 
 ### 📈 Contribution Journey
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaryan-saini&theme=tokyonight" width="100%" alt="Contribution Timeline"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aaryankrsaini&theme=tokyonight" width="100%" alt="Contribution Timeline"/>
 
 ### 📋 Performance Metrics
 
 <table>
 <tr>
 <td width="33%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaryan-saini&theme=tokyonight" width="100%" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aaryankrsaini&theme=tokyonight" width="100%" alt="GitHub Stats"/>
 </td>
 <td width="33%" align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaryan-saini&theme=tokyonight&hide_border=true&background=1a1a2e&stroke=764ba2&ring=667eea&fire=f093fb&currStreakLabel=f093fb" width="100%" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaryankrsaini&theme=tokyonight&hide_border=true&background=1a1a2e&stroke=764ba2&ring=667eea&fire=f093fb&currStreakLabel=f093fb" width="100%" alt="GitHub Streak"/>
 </td>
 <td width="33%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaryan-saini&theme=tokyonight" width="100%" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aaryankrsaini&theme=tokyonight" width="100%" alt="Top Languages"/>
 </td>
 </tr>
 </table>
@@ -225,7 +225,7 @@ Before that, **Web Developer Intern at Saatvik Fincorp** (May – July 2025).
 </tr>
 <tr>
 <td align="center">
-<a href="https://github.com/Aaryan-Saini">
+<a href="https://github.com/aaryankrsaini">
 <img src="https://img.shields.io/badge/⚡_GITHUB-EXPLORE_REPOS-f093fb?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0f23" height="50">
 </a>
 </td>
