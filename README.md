@@ -41,6 +41,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%">
 </td>
 <td width="65%" valign="top">
+
 **Junior Quality Engineer at Kayease** (Dec 2025 – now), testing web and mobile apps: manual, functional, regression, smoke, UI and cross-browser testing.
 
 - End-to-end testing of Sales Management Systems and a School ERP across multiple user roles
