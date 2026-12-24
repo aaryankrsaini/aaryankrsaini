@@ -3,7 +3,7 @@
   <img src="assets/banner.webp" alt="Aaryan Kumar Saini" width="100%">
 </picture>
 
-I'm **Aaryan Kumar Saini** (`aaryankrsaini`), a junior quality engineer at [Kayease](https://kayease.com) in Jaipur, India. I test web and mobile apps across every role that uses them, and I build browser and Android tools along the way.
+I'm **Aaryan Kumar Saini** (`aaryankrsaini`), a junior quality engineer at [Kayease](https://kayease.com) in Jaipur, India. Day to day I test business software such as sales management systems and school ERPs. I also build my own tools, and three of them are below.
 
 **[Portfolio](https://aaryansaini.vercel.app)** &nbsp;&nbsp; **[Résumé](https://aaryansaini.vercel.app/resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/aaryan-saini)** &nbsp;&nbsp; **[Email](mailto:aaryankrsaini24@gmail.com)**
 
@@ -88,18 +88,18 @@ December 2025 to now
 **Web developer intern, [Saatvik Fincorp](https://saatvikfincorp.com)**<br>
 May to July 2025
 
-- Led three people to design, build and launch the company website from scratch.
+- Led a team of three to design, build and launch the company website from scratch.
 - Wrote the test cases for its critical flows, reported bugs and verified the fixes.
 
 ## Skills
 
-| | |
-| :-- | :-- |
-| **Testing** | Manual, functional, regression, smoke, sanity, integration, system and UAT |
-| **Coverage** | Cross-browser, responsive and mobile testing, sign-in and OTP flows, API testing (basics), database testing |
-| **Tools** | Jira, Postman, K6, Git, GitHub, Chrome DevTools, VS Code |
-| **Languages** | JavaScript, Python, SQL, HTML, CSS |
-| **Databases** | MySQL, PostgreSQL (basics) |
+<table>
+  <tr><td><b>Testing</b></td><td>Manual, functional, regression, smoke, sanity, integration, system and UAT</td></tr>
+  <tr><td><b>Coverage</b></td><td>Cross-browser, responsive and mobile testing, sign-in and OTP flows, API testing (basics), database testing</td></tr>
+  <tr><td><b>Tools</b></td><td>Jira, Postman, K6, Git, GitHub, Chrome DevTools, VS Code</td></tr>
+  <tr><td><b>Languages</b></td><td>JavaScript, Python, SQL, HTML, CSS</td></tr>
+  <tr><td><b>Databases</b></td><td>MySQL, PostgreSQL (basics)</td></tr>
+</table>
 
 ## Education and recognition
 
