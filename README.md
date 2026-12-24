@@ -53,17 +53,31 @@ JavaScript, Manifest V3
 
 <br clear="both">
 
-<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-fincorp.webp" alt="The Saatvik Fincorp home page in a browser window"></a>
+<a href="https://saatvikfincorp.com"><img align="right" width="420" src="assets/saatvik-fincorp.webp" alt="The Saatvik Fincorp home page, headed: Many EMIs? Make it one."></a>
 
 ### [Saatvik Fincorp](https://saatvikfincorp.com)
 
-The company website for a loan advisory firm. As a web developer intern I led a team of three to design, build and launch its 10+ pages, then tested it across browsers and devices before release.
+The company website for a loan advisory firm. As a web developer intern I led a team of three to design, build and launch it, and it reached more than 1,000 people in its first month.
 
-It reached more than 1,000 people in its first month.
+I still work on it. It now has guides in English, Hindi, Kannada and Telugu.
 
 HTML, CSS, JavaScript
 
 **[Visit the website](https://saatvikfincorp.com)**
+
+<br clear="both">
+
+<img align="right" width="420" src="assets/saatvik-crm.webp" alt="The CRM dashboard with sample data: new leads, pipeline value, and how many leads are at each step">
+
+### Saatvik CRM
+
+The staff system behind Saatvik Fincorp. Leads from ads, WhatsApp and the website land in one place, and staff take each one through eight steps, from the first call to the loan being paid out.
+
+It also tracks customers, their EMIs and payouts, with separate access for each role.
+
+React, TypeScript, Firebase
+
+The screenshot shows sample data. The code is private.
 
 <br clear="both">
 
@@ -93,19 +107,39 @@ May to July 2025
 
 ## Skills
 
-<table>
-  <tr><td><b>Testing</b></td><td>Manual, functional, regression, smoke, sanity, integration, system and UAT</td></tr>
-  <tr><td><b>Coverage</b></td><td>Cross-browser, responsive and mobile testing, sign-in and OTP flows, API testing (basics), database testing</td></tr>
-  <tr><td><b>Tools</b></td><td>Jira, Postman, K6, Git, GitHub, Chrome DevTools, VS Code</td></tr>
-  <tr><td><b>Languages</b></td><td>JavaScript, Python, SQL, HTML, CSS</td></tr>
-  <tr><td><b>Databases</b></td><td>MySQL, PostgreSQL (basics)</td></tr>
-</table>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/skills-mobile.webp">
+  <img src="assets/skills.webp" alt="Testing skills, with the tools and languages I use: Jira, Postman, K6, Git, GitHub, Chrome DevTools, JavaScript, Python, HTML, CSS, MySQL and PostgreSQL" width="100%">
+</picture>
+
+<details>
+<summary>Skills as text</summary>
+
+- **Testing:** manual, functional, regression, smoke, sanity, integration, system and UAT
+- **Coverage:** cross-browser, responsive and mobile testing, sign-in and OTP flows, API testing (basics), database testing
+- **Tools:** Jira, Postman, K6, Git, GitHub, Chrome DevTools, VS Code
+- **Languages:** JavaScript, Python, SQL, HTML, CSS
+- **Databases:** MySQL, PostgreSQL (basics)
+
+</details>
 
 ## Education and recognition
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/education-mobile.webp">
+  <img src="assets/education.webp" alt="BCA in Artificial Intelligence and Data Science, Poornima University, with four awards and competitions" width="100%">
+</picture>
+
+<details>
+<summary>Education as text</summary>
 
 **BCA in Artificial Intelligence and Data Science**, Poornima University, Jaipur. CGPA 8.20 out of 10.
 
 - 50% merit scholarship, Poornima University
 - Top 10, Prayogam inter-university competition
 - Top 50, Hack2Skill hackathon
-- Certifications in MySQL, Excel, data structures and algorithms, cyber-security and prompt engineering
+- Google Solution Challenge, team project (EMSOS)
+
+</details>
+
+**Certifications:** MySQL, Excel, data structures and algorithms, cyber-security, prompt engineering
