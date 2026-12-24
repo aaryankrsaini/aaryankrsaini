@@ -5,7 +5,7 @@
 
 I'm **Aaryan Kumar Saini** (`aaryankrsaini`), a junior quality engineer at [Kayease](https://kayease.com) in Jaipur, India. Day to day I test business software such as sales management systems and school ERPs. I also build my own tools, and three of them are below.
 
-**[Portfolio](https://aaryansaini.vercel.app)** &nbsp;&nbsp; **[Résumé](https://aaryansaini.vercel.app/resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/aaryan-saini)** &nbsp;&nbsp; **[Email](mailto:aaryankrsaini24@gmail.com)**
+**[Portfolio](https://aaryankrsaini.vercel.app)** &nbsp;&nbsp; **[Résumé](https://aaryankrsaini.vercel.app/Aaryan-Kumar-Saini-Resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/aaryan-saini)** &nbsp;&nbsp; **[Email](mailto:aaryankrsaini24@gmail.com)**
 
 <sub>The locator in the banner works. Run it on my profile page and Playwright finds the banner.</sub>
 
@@ -25,7 +25,7 @@ JavaScript, Node.js, scrcpy, WebCodecs
 
 <br clear="both">
 
-<a href="https://aaryansaini.vercel.app/#work"><img align="right" width="420" src="assets/locator-picker.webp" alt="A shop page with its button outlined in violet and the message: Captured 1, role"></a>
+<a href="https://aaryankrsaini.vercel.app/#work"><img align="right" width="420" src="assets/locator-picker.webp" alt="A shop page with its button outlined in violet and the message: Captured 1, role"></a>
 
 ### Locator Picker
 
@@ -35,7 +35,7 @@ Record a whole flow and export it as locators, test steps or a runnable test fil
 
 JavaScript, Playwright, Manifest V3
 
-**[See it on my portfolio](https://aaryansaini.vercel.app/#work)** (the code is private)
+**[See it on my portfolio](https://aaryankrsaini.vercel.app/#work)** (the code is private)
 
 <br clear="both">
 
